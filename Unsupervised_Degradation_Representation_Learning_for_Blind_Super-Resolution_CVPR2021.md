@@ -36,7 +36,7 @@
 
 给一个image patch 作为query, 与该query来自同一张图的patch为 positive samples ,反之为negative samples.
 
-![image-20211008164010592](Unsupervised Degradation Representation Learning for Blind Super-Resolution_CVPR2021.assets/image-20211008164010592.png)
+![image-20211008164010592](Unsupervised_Degradation_Representation_Learning_for_Blind_Super-Resolution_CVPR2021.assets/image-20211008164010592.png)
 
 
 
@@ -50,7 +50,7 @@ B个LR图, 代表着B种不同的退化.
 
 先随机选一个LR, 然后从每张LR图中 随机切两个 patch 得到2B 个patch,2B个patch使用退化encoder进行编码.
 
-![image-20211008165328979](Unsupervised Degradation Representation Learning for Blind Super-Resolution_CVPR2021.assets/image-20211008165328979.png)
+![image-20211008165328979](Unsupervised_Degradation_Representation_Learning_for_Blind_Super-Resolution_CVPR2021.assets/image-20211008165328979.png)
 
 #### 退化感知SR网络
 
@@ -58,7 +58,7 @@ DASR网络结构:
 
 通过退化表示R , 来预测卷积核w和调试系数v. 从而使DASR 可以很好地利用退化信息来适应特定的退化。 
 
-![image-20211008165528739](Unsupervised Degradation Representation Learning for Blind Super-Resolution_CVPR2021.assets/image-20211008165528739.png)
+![image-20211008165528739](Unsupervised_Degradation_Representation_Learning_for_Blind_Super-Resolution_CVPR2021.assets/image-20211008165528739.png)
 
 **DASR 网络**
 
@@ -84,7 +84,7 @@ DASR网络结构:
 
 
 
-![image-20211008174310883](Unsupervised Degradation Representation Learning for Blind Super-Resolution_CVPR2021.assets/image-20211008174310883.png)
+![image-20211008174310883](Unsupervised_Degradation_Representation_Learning_for_Blind_Super-Resolution_CVPR2021.assets/image-20211008174310883.png)
 
 L_sr为L1 loss
 

@@ -17,7 +17,7 @@
 
 
 
-![image-20210915172549547](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210915172549547.png)
+![image-20210915172549547](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210915172549547.png)
 
 
 
@@ -29,11 +29,11 @@ HR 通过降采样生成器生成L_down,怎样判断L_down和 真实的I_Lr 分�
 
 降采样器和判别器的目标损失如下:
 
-![image-20210915171946706](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210915171946706.png)
+![image-20210915171946706](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210915171946706.png)
 
 常用的方法定义L_data 是使用一个已知的降采样操作R_HR如bicubic方法 :
 
-![image-20210915172227529](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210915172227529.png)
+![image-20210915172227529](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210915172227529.png)
 
 
 
@@ -47,7 +47,7 @@ HR 通过降采样生成器生成L_down,怎样判断L_down和 真实的I_Lr 分�
 
 使用L_LFL 来替代 L_data ,  LFL 旨在减少为计算L_data而预定下采样算子产生的偏差。
 
-![image-20210915175939389](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210915175939389.png)
+![image-20210915175939389](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210915175939389.png)
 
 
 
@@ -75,13 +75,13 @@ LFL 的主要限制是它旨在保持 HR 和 LR 图像之间的一致性，而�
 
 将学习到的下采样模型 D 线性化为相应的 2D 核 k.
 
-![image-20210916092828409](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916092828409.png)
+![image-20210916092828409](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916092828409.png)
 
 可以解释为 N 个输入上可能有噪声的下采样网络的平均值，因此内核 ¯k 是预训练网络的正则化表示.
 
 得到估计的核k后, ADL的定义如下:
 
-![image-20210916093433831](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916093433831.png)
+![image-20210916093433831](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916093433831.png)
 
 **与式子(3)中预先确定的算子 R_HR 或 B 不同，这里的退化核 k 是从训练数据中自适应学习的，与对抗性损失 L_adv 的冲突较小.**
 
@@ -94,7 +94,7 @@ ADL实践方法中的两点改进:
 - 通过观察, 使用LFL损失, 即使只训练很少个iter, 都能在很大程度上模拟到目标下采样模型. 所以不需要完全训练好的下采样模型.使用LFL损失训练一个t_warmup  iterations 就可以. 然后根据训练得到的下采样模型D,  我们可以计算出 退化核 k. 
 - 定期调整退化核k以防止我们的下采样模型偏向于固定的算子.
 
-![image-20210916104530973](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916104530973.png)
+![image-20210916104530973](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916104530973.png)
 
 开始使用LFL计算L_data
 
@@ -108,7 +108,7 @@ ADL实践方法中的两点改进:
 
 下图表明了,如果L_data使用预定义好的退化核,那么学习得到的I_down,会偏向与预定义好的退化核, 而不是实际理想的退化模型.
 
-![image-20210915180356342](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210915180356342.png)
+![image-20210915180356342](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210915180356342.png)
 
 
 
@@ -116,9 +116,9 @@ ADL实践方法中的两点改进:
 
 使用了 L1 损失, 感知损失L_per, 对抗损失L_gan
 
-![image-20210916111540869](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916111540869.png)
+![image-20210916111540869](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916111540869.png)
 
-![image-20210916111653574](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916111653574.png)
+![image-20210916111653574](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916111653574.png)
 
 
 
@@ -147,7 +147,7 @@ for ki in degradation kernels:
 
 使用不同的L_data计算方法, 在不同的合成核和尺度上 训练降采样模型.生成的I_down 和实际lr之间的psnr 对比, 实验方法:
 
-![image-20210916115239102](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916115239102.png)
+![image-20210916115239102](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916115239102.png)
 
 可以看到前两种方法,在k0k1 上表现较好, 但是当实际的降质核与其不一致时, 其得到的lr表现就不行了.
 
@@ -165,4 +165,4 @@ table 4, 表明了该降质方法可以处理不同相机得到的真实lr图像
 
 > 此处的Oracle 指的是已知 该真实lr的降质过程, 并用其作为预降质操作训练降采样器. 或者已知其降质的lr图像, 即已知与hr成对的lr.
 
-![image-20210916170915712](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021.media/image-20210916170915712.png)
+![image-20210916170915712](Toward_Real-World_SR_via Adaptive_Downsampling_model_TPAMI_2021.media/image-20210916170915712.png)

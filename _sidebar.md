@@ -1,6 +1,6 @@
 #### [超分综述](review)
-#### [Transformer综述](A Survey on Visual Transformer)
-#### [Small,tiny, dot object detect thinking](Small-ting-Dot-ObjectDect-thinking)
+#### [Transformer综述](A-Survey-on-Visual-Transformer)
+#### [Small tiny dot object detect thinking](Small-ting-Dot-ObjectDect-thinking)
 #### SISR
 - [SISRReview](SISR-review)
 - [CRA](CRA)
@@ -9,7 +9,6 @@
 - [DeepLPF](DeepLPF)
 - [Distill_AT_SR](distill_at)
 - [DRN](DRN)
-- [DRN_wws](DRN_wws)
 - [FSRNet](fsrnet)
 - [Guided-Freq-Sepa](Guided)
 - [LIR](LIR)
@@ -27,15 +26,15 @@
 - [BSRGAN](BSRGAN)
 - [Real_BSRGAN](Real_BSRGAN)  
 - [BlindSR相关方法总结](BlindSR相关方法总结)
-- [DRL_DASR](Unsupervised Degradation Representation Learning for Blind Super-Resolution_CVPR2021)
+- [DRL_DASR](Unsupervised_Degradation_Representation_Learning_for_Blind_Super-Resolution_CVPR2021)
 - [KOALAnet](KOALAnet_Blind_Super-Resolution_Using_Kernel-Oriented_Adaptive_Local_Adjustment_CVPR_2021_paper)
 - [FKP](Flow-based_cvpr2021)
-- [ADL](Toward Real-World SR via Adaptive Downsampling model_TPAMI 2021)
+- [ADL](Toward-Real-World-SR-via-Adaptive-Downsampling-model_TPAMI-2021)
 - [ZSSR](ZSSR_CVPR2018)
 - [CMDSR](CMDSR_2021)
 - [RealSR_CVPR2020_NTIRErank1](RealSR_CVPR2020_NTIRErank1)
-- [SRMD](Learning a Single Convolutional Super-Resolution Network forMultiple Degradations_CVPR2018)
-- [IKC](Blind Super-Resolution With Iterative Kernel Correction_CVPR2019)
+- [SRMD](Learning_a_Single_Convolutional_Super-Resolution_Network_forMultiple_Degradations_CVPR2018)
+- [IKC](Blind_Super-Resolution_With_Iterative_Kernel_Correction_CVPR2019)
 - [A-ESRGAN](A_ESRGAN)
 #### VSR
 - [VSRReview](VSR-review)
@@ -43,8 +42,13 @@
 #### 网络加速
 ##### 网络轻量化 
 - [GhostSR](GhostSR)
+
 - [网络运算量计算](网络运算量计算)
+
 - [轻量化网络设计](https://gitlab.bbwh.loc/beyondbitwh/AI-algorithm/weeklyandpaper/-/wikis/zsl_reports/轻量化网络设计调研/轻量化网络设计)
+
+  无
+
 - [模型性能分析](模型性能分析)
 #### 视频目标检测
 - [MEGA](MEGA)
@@ -63,18 +67,18 @@
 - [双目测距的理论原理](双目测距的理论原理)
 - [立体匹配算法原理](立体匹配算法原理)
 #### 原始数据去噪
-- [传统ISP](Image Signal Processor)
+- [传统ISP](Image-Signal-Processor)
 - [5篇论文总结](rawdatadenoise)
 - [图像去噪](图像去噪)
 #### cvpr2021
 - [cvpr2021](cvpr2021)
 - [cvpr2021-D2C](D2C-SR)
 - [cvpr2021-AdderSR](AdderSR)
-- [cvpr2021-SMSR](CVPR2021_Exploring Sparsity in Image Super-Resolution for Efficient Inference)
+- [cvpr2021-SMSR](CVPR2021_Exploring_Sparsity_in_Image_Super-Resolution_for_Efficient_Inference)
 - [cvpr2021-DA_SR](DA_SR_CVPR2021)
 - [cvpr2021-DASR](cvpr2021_DASR)
 #### 场景文本识别论文
 - [Textzoom](Textzoom)
 - [cvpr2021-STT](Scene_Text_Telescope_Text-Focused_Scene_Image_Super-Resolution_CVPR_2021)
-- [TPGSR2021](Text Prior Guided Scene Text Image Super-resolution 2021)
+- [TPGSR2021](Text_Prior_Guided_Scene_Text_Image_Super-resolution_2021)
 - [场景识别相关论文总结](STR_review)

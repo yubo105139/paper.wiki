@@ -18,7 +18,7 @@ n:超分辨率问题中如果先去噪在超分辨率，会损失一些信息，
 
 假设模糊核是pxp先将其拉伸成 p^2 x1，再用pca降维将其投影到t维线性空间，再将这个向量和噪声向量连接起来。再将其抻成WxHxt，这一步就是tx1x1 --> txWxH，就把1x1 --> WxH，第i个图的整个元素都是t_i。
 
-![image-20211009161448289](Learning a Single Convolutional Super-Resolution Network forMultiple Degradations_CVPR2018.assets/image-20211009161448289.png)
+![image-20211009161448289](Learning_a_Single_Convolutional_Super-Resolution_Network_forMultiple_Degradations_CVPR2018.assets/image-20211009161448289.png)
 
 
 
@@ -26,7 +26,7 @@ n:超分辨率问题中如果先去噪在超分辨率，会损失一些信息，
 
 论文提出的方法并没有过多的注重网络结构的设计，创新点就在于网络的输入同时融入了噪声和模糊核。论文的网络结构主要由“Conv+BN+ReLU”这样的块，整体如下：
 
-![image-20211009161545536](Learning a Single Convolutional Super-Resolution Network forMultiple Degradations_CVPR2018.assets/image-20211009161545536.png)
+![image-20211009161545536](Learning_a_Single_Convolutional_Super-Resolution_Network_forMultiple_Degradations_CVPR2018.assets/image-20211009161545536.png)
 
 卷积层的个数是12，每一层特征图的个数是128。
 
@@ -63,7 +63,7 @@ batch size=128,
 
 实验结果
 
-![image-20211009162405802](Learning a Single Convolutional Super-Resolution Network forMultiple Degradations_CVPR2018.assets/image-20211009162405802.png)
+![image-20211009162405802](Learning_a_Single_Convolutional_Super-Resolution_Network_forMultiple_Degradations_CVPR2018.assets/image-20211009162405802.png)
 
 其中SRMDNF表示退化模型中没考虑噪声的SRMD。
 
