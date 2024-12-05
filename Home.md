@@ -1,6 +1,6 @@
 # 存放论文与研发相关文档:
 
-1. 论文见右侧sidebar;
+1. [论文见右侧](sidebar);
 
 2. [Markdown公式手册](https://md.bbwh.loc/s/Qlen0u-wG)
 
